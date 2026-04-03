@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <title>Login Page</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body style="background: linear-gradient(to right,blue, purple, pink );">
+    <header class="headlogin">
+        <div>
+            <h2 style="font-size: 40px; color: aqua; text-shadow: 2px black;">Login page</h2>
+        </div>
+        <div class="contantlogin">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </div>
+    </header>
+    <main style="display: flex; justify-content: center; text-align: center; padding: 20px;">
+        <div class="mainpage" style="background-color: antiquewhite;">
+            <div>
+                <h2>Login</h2>
+            </div>
+            <div class="field" style="text-align: left;">
+                <div class="form-row-loginname">
+                    <div class="form-group-loginname">
+                        <label style="text-align: left; display: block; font-size: 20px;">Full Name</label>
+                        {{ form.name }}
+                    </div>
+                     <div class="form-group-loginname">
+                        <label style="text-align: left; display: block; font-size: 20px;">Email</label>
+                        {{ form.email }}
+                    </div>
+                      <div class="form-group-loginname">
+                        <label style="text-align: left; display: block; font-size: 20px;">Mobile Number</label>
+                        {{ form.mobile }}
+                    </div>
+                    <div class="form-group-loginname">
+                        <label style="text-align: left; display: block; font-size: 20px;">password</label>
+                        {{ form.password }}
+                    </div>
+                </div>
+                <div class="btn">
+                    <div>
+                        <a href="#">forgot password</a>
+                    </div>
+                    <div class="loginbtn">
+                        <input type="submit"  value="login">
+                    </div>
+                </div>
+                 <div class="registrationbtn">
+                        <button><a href="#">new Registration</a></button>
+                </div>
+            </div>
+    </main>
+    <footer></footer>
+</body>
+
+</html>

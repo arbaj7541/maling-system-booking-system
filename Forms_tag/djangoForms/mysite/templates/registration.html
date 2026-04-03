@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header class="header">
+        <div class="img">
+            <img src="{% static 'image/1.webp' %}" alt="">
+        </div>
+    </header>
+    <main style="width: 100%;">
+        <form method="post">
+            <section class="first">
+                <div class="first_t">
+                    <div class="title">
+                        <h1 class="head">Registration Form</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit.<br> Consectetur odit,
+                            sed provident eos tempora et.</p>
+                    </div>
+                    <div class="date">
+                        <h3>DATE OF REGISTRATION</h3>
+                        {{form.DOB}}
+                    </div>
+                </div>
+            </section>
+            <section class="second" >
+                <h1 class="section-title">Personal Details</h1>
+                <div class="forms">
+                    <div class="form-row-name">
+                        <div class="form-group-name">
+                            <label>Full Name</label>
+                            {{ form.full_name }}
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nick Name</label>
+                            {{ form.nickname }}
+                        </div>
+
+                        <div class="form-group">
+                            <label>Place Of Birth</label>
+                            {{ form.placebirth }}
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Date Of Birth</label>
+                            {{ form.DOB }}
+                        </div>
+
+                        <div class="form-group">
+                            <label>Nationality</label>
+                            {{ form.nationality}}
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email</label>
+                            {{ form.email }}
+                        </div>
+                        <div class="form-group">
+                            <label>Domicile</label>
+                            {{ form.domicile}}
+                        </div>
+                    </div>
+                    <div class="form-row-gender">
+                        <div class="gender-group">
+                            <label>Gender</label>
+                            <div class="radio-inline">
+                                {% for radio in form.gender %}
+                                <label class="radio-option">
+                                    {{ radio.tag }} {{ radio.choice_label }}
+                                </label>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>CP Domicile</label>
+                            {{ form.cpdomicile }}
+                        </div>
+                    </div>
+                    <div class="form-row-merita">
+                         <div class="merital-group">
+                            <label>Merital Status</label>
+                            <div class="radio-inline">
+                                {% for status in form.marital %}
+                                <label class="radio-option">
+                                    {{ status.tag }} {{ status.choice_label }}
+                                </label>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Start Time</label>
+                            {{ form.time}}
+                        </div>
+                    </div>
+                     <div class="form-row">
+                        <div class="form-group">
+                            <label>Country</label>
+                            {{ form.country }}
+                        </div>
+                        <div class="form-group">
+                            <label>Post Code</label>
+                            {{ form.post}}
+                        </div>
+                    </div>
+                     <div class="form-row">
+                        <div class="form-group">
+                            <label>National Id</label>
+                            {{ form.nationalid }}
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            {{ form.phone}}
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="third">
+                <h2>Address</h2>
+                <div class="adress">
+                    <div class="form-adress-parmanent">
+                        <div class="form-row-adress">
+                            <label>Parmanent Address</label>
+                            {{form.parmanent}}
+                        </div>
+                    </div>
+                    <div class="form-row-add">
+                        <div class="form-group-add"->
+                            <label>The City</label>
+                            {{ form.city}}
+                        </div>
+                        <div class="form-group-add">
+                            <label>Present State</label>
+                            {{ form.state}}
+                        </div>
+                    </div>
+                    <div class="form-row-add">
+                        <div class="form-group-add"->
+                            <label>Zip Code</label>
+                            {{ form.zip}}
+                        </div>
+                        <div class="form-group-add">
+                            <label>Student Trustee</label>
+                            {{ form.trustee}}
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </form>
+    </main>
+    <footer style="text-align: center; background: gray;">
+         <h2>Address</h2>
+    </footer>
+</body>
+
+</html>

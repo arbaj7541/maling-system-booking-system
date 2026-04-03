@@ -1,0 +1,63 @@
+/* contact Form */
+.main{
+    border: 2px black solid;
+    margin: auto;
+    width: 450px;
+    height: 400px; 
+    margin-top: 30px; 
+}
+
+.contact{
+    text-align: center;
+    align-self: auto;
+}
+
+.name_f input{
+    width: 250px;
+    height: 5px;
+    padding: 8px;
+    margin-left: 25px;
+}
+
+.email_f input{
+    width: 250px;
+    height: 5px;
+    padding: 8px;
+    margin: 5px;
+    margin-left: 25px;
+
+}
+
+.mob_f input{
+    width: 250px;
+    height: 5px;
+    padding: 8px;
+    margin: 5px;
+    margin-left: 25px;
+
+}
+
+.message_f textarea{
+    width: 250px;
+    height: 80px;
+    padding: 8px;
+    margin: 5px;
+    margin-left: 25px;
+    background: none;
+    border: 2px black solid;
+    color: black;
+
+}
+.consubmit input{
+ height: 30px;
+ width: 65px;
+}
+
+.consubmit .conbtn{
+    margin-left: 20px;
+}
+
+.hading{
+    text-align: center;
+    align-items: center;
+}

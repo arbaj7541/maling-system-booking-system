@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <div class="main">
+        <h1 class="hading">contact Form</h1>
+        <table class="contact">
+            <form method="POST" action=''>{% csrf_token %}>
+                <tr>
+                    <td class="name">Name</td>
+                    <td class="name_f">{{form.full_name}}</td>
+                </tr>
+                <tr>
+                    <td class="email">Email</td>
+                    <td class="email_f">{{form.email}}</td>
+                </tr>
+                <!-- <tr>
+                    <td class="mob">Mobile number</td>
+                    <td class="mob_f">{{form.mob}}</td>
+                </tr> -->
+                <tr>
+                    <td class="message">Message</td>
+                    <td class="message_f">{{form.message}}</td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center; width: 55px; height: 30px; margin-top: 25px;"
+                        class="consubmit">
+                        <input type="submit" name="submit" value="submit" class="conbtn">
+                        <input type="reset" name="submit" value="reset" class="conbtn">
+
+                    </td>
+                </tr>
+            </form>
+        </table>
+    </div>
+</body>
+
+</html>

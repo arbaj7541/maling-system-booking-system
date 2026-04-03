@@ -1,0 +1,523 @@
+
+/* contact Form */
+.main{
+    border: 2px black solid;
+    margin: auto;
+    width: 450px;
+    height: 400px; 
+    margin-top: 30px; 
+}
+
+.contact{
+    text-align: center;
+    align-self: auto;
+}
+
+.name_f input{
+    width: 250px;
+    height: 5px;
+    padding: 8px;
+    margin-left: 25px;
+}
+
+.email_f input{
+    width: 250px;
+    height: 5px;
+    padding: 8px;
+    margin: 5px;
+    margin-left: 25px;
+
+}
+
+.mob_f input{
+    width: 250px;
+    height: 5px;
+    padding: 8px;
+    margin: 5px;
+    margin-left: 25px;
+
+}
+
+.message_f textarea{
+    width: 250px;
+    height: 80px;
+    padding: 8px;
+    margin: 5px;
+    margin-left: 25px;
+    background: none;
+    border: 2px black solid;
+    color: black;
+
+}
+.consubmit input{
+ height: 30px;
+ width: 65px;
+}
+
+.consubmit .conbtn{
+    margin-left: 20px;
+}
+
+.hading{
+    text-align: center;
+    align-items: center;
+}
+
+
+
+
+/* ragistration form css */
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    width: 100%;
+    height: 300px;
+    background-color: bisque;
+}
+.img img{
+    width: 100%;
+    height: 300px;
+    background-color: gray; 
+}
+.first{
+    border: 2px black solid;
+    margin-top: 5px;
+}
+.first_t{
+    padding: 20px;
+}
+.title h1{
+    color: gray;
+    font-size: 50px;
+}
+.title p{
+    font-size: 25px;
+    color: aqua;
+}
+
+.date{
+    margin-left: 80%;
+    margin-top: -3%;
+}
+
+
+.second {
+    border: 2px solid gray;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.forms {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-row-name {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.form-row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.form-group-name input{
+    width: 650px;
+    padding: 8px;
+    margin-top: 5px;
+}
+.form-group-name {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group input {
+    width: 300px;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+
+.form-row-gender{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 13%;
+}
+.radio-inline {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.radio-inline  input{
+    display: flex;
+}
+
+
+.form-row-merita{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 17.5%;
+}
+
+.third{
+    border: 2px solid gray;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+}
+.third h2{
+    text-decoration: underline;
+}
+
+.form-adress-parmanent{
+    display: flex;
+
+}
+.form-row-adress{
+    display: flex;
+    margin-top: 20px;
+      width: 100%;
+      gap: 30px;
+}
+.form-row-adress textarea{
+    width: 640px;
+    height: 100px;
+    background: none;
+    border: 2px black solid;
+    color: black;
+}
+.form-row-add {
+    width: 100%;
+    display: flex;
+    margin-left: 150px;
+    margin-top: 20px;
+    gap: 40px;
+}
+.form-group-add{
+    display: flex;
+    flex-direction: column;
+     gap: 5px;
+
+}
+.form-group-add input{
+    width: 300px;
+    height: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* login page css */
+
+.headlogin{
+    display: flex;
+    gap: 50%;
+    padding: 20px;
+    background: linear-gradient(to right, red,white, black);
+}
+
+.contantlogin ul{
+    display: flex;
+    gap: 70px;
+    margin-top: 20px;
+    font-size: 30px;
+    list-style: none; 
+}
+
+.contantlogin ul a{
+    text-decoration: none;
+    color: white;
+}
+
+.mainpage{
+    justify-content: center;
+    height: 500px;
+    width: 500px;
+    border-top-left-radius: 150px;
+    background: linear-gradient(to right, gray,white,black);
+}
+.mainpage h2{
+    font-size: 30px;
+    color: red;
+    margin-top: 10px;
+}
+
+.field label{
+ text-align: left;
+}
+
+.form-row-loginname {
+    width: 100%;
+    /* display: flex; */
+    margin-left: 70px;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.form-group-loginname input {
+    width: 350px;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 10px;
+}
+
+.form-group-loginname {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+   
+}
+
+
+.btn{
+display: flex;
+margin-top: 50px;
+justify-content: center;
+gap: 40px;
+}
+
+.btn a{
+    font-size: 23px;
+}
+.btn .loginbtn input{
+    width: 80px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.registrationbtn{
+    text-align: center;
+    margin-top: 10px;
+}
+.registrationbtn button{
+    background: none;
+    border: none;
+    font-size: 20px;
+}
+
+
+
+
+
+/* enquiry form css */
+
+
+.headenquiry{
+    text-align: center;
+}
+
+.headenquiry h1{
+    font-size: 40px;
+    text-shadow: 5px 5px 8px gray;
+}
+
+.mainenquiry{
+    background: linear-gradient(to left, blue,yellow,red) ;
+    padding: 10px;
+    justify-content: center;
+}
+
+.form-enquiry{
+    gap: 20px; 
+    border: 2px black solid;
+    width: 50%;
+    background: white;
+    margin-top: 10px;
+}
+
+.form-row-enquiry{
+    margin-left: 5px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.form-row-enquiry input,textarea{
+    width: 95%;
+    height: 30px;
+    gap: 20px;
+    border: none;
+    border-bottom: 1px black solid;
+    background: linear-gradient(to left,powderblue,white,powderblue);
+    border-radius: 5px;
+    color: blue;
+    font-size: 15px;
+}
+
+.addressenquiry{
+    margin-left: 8px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    border: 1px gray solid;
+    justify-content: center;
+    width: 95%;
+    font-size: 20px;
+}
+
+.address-row-enquiry{
+    margin-left: 5px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.address-row-enquiry label{
+    font-size: 15px;
+}
+
+.address-row-enquiry input{
+    width: 97%;
+    height: 30px;
+    gap: 20px;
+    border: none;
+    border-bottom: 1px black solid;
+    background: linear-gradient(to left,powderblue,white,powderblue);
+    border-radius: 5px;
+    color: blue;
+    font-size: 15px;
+}
+
+
+.address-column-enquiry{
+    margin-left: 15px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+
+}
+
+.address-row{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.address-row input,Select{
+    width: 95%;
+    height: 30px;
+    gap: 20px;
+    border: none;
+    border-bottom: 1px black solid;
+    background: linear-gradient(to left,powderblue,white,powderblue);
+    border-radius: 5px;
+    color: blue;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.enquirybtn{
+    text-align: center;
+    justify-content: center;
+    background-color: blue;
+    margin-top: 15px;
+    height: 25px;
+    margin-bottom: 8px;
+    width: 97%;
+    margin-left: 1.5%;
+    border-radius: 5px;
+
+}
+
+.enquirybtn input{
+    height: 25px;
+    background: none;
+    color: aliceblue;
+    font-size: 20px;
+    border: none;
+}
+
+
+@media (max-width:768px){
+
+/* enquiry form */
+.form-enquiry{
+    width: 90%;
+}
+
+.address-column-enquiry{
+    flex-direction: column;
+}
+
+/* registration form */
+.form-row{
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group input{
+    width: 100%;
+}
+
+.form-group-name input{
+    width: 100%;
+}
+
+.form-row-adress textarea{
+    width: 100%;
+}
+
+.form-row-add{
+    flex-direction: column;
+    margin-left: 0;
+}
+
+.form-group-add input{
+    width: 100%;
+}
+
+/* login page */
+.mainpage{
+    width: 90%;
+}
+
+/* contact form */
+.main{
+    width: 90%;
+}
+
+.name_f input,
+.email_f input,
+.mob_f input,
+.message_f textarea{
+    width: 85%;
+}
+
+}
